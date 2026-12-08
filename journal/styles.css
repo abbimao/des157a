@@ -1,0 +1,124 @@
+img {
+
+    max-width: 100%;
+
+    height: auto;
+
+    display: block;
+
+}
+
+body {
+    background-image: url("images/pink_rice.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+p {
+    font-family: "Red Hat Display", sans-serif;
+}
+
+header {
+    color: white;
+
+    font-size: 50px;
+
+    text-align: center;
+
+    height: 300px;
+
+    display: flex;
+    
+    background-color: rgb(80, 4, 37);
+
+
+
+}
+
+
+
+h1 {
+
+    margin: auto;
+    font-family: Special Gothic Expanded One, sans-serif;
+
+}
+
+
+
+h2 {
+
+    margin-top: 0;
+    font-family: Special Gothic Expanded One, sans-serif;
+
+}
+
+h3 {
+    font-family: Special Gothic Expanded One, sans-serif;
+}
+
+
+article {
+
+    margin: 20px;
+
+    max-width: 700px;
+
+
+
+}
+
+
+section {
+
+    border: 2px solid black;
+    padding: 20px;
+    margin: 0 auto;
+    border-radius: 10px;
+    background-color: rgb(255, 204, 218);
+    width: fit-content;
+    max-width: 90%;
+    margin-bottom: 20px;
+    margin-top: 20px;
+
+
+}
+
+
+
+footer {
+
+    text-align: center;
+    background-color: rgb(255, 0, 98);
+    padding: 10px;
+
+}
+
+footer a {
+    color: white;
+    font-family: Special Gothic Expanded One, sans-serif;
+}
+
+@media screen and (min-width: 900px) {
+
+    #teasers {
+
+        display: grid;
+
+        grid-template-columns: 1fr 1fr;
+
+        max-width: 1000px;
+
+        margin: auto;
+
+        gap: 40px;
+        margin-top: 20px;
+
+    }
+
+    article {
+            margin: auto;
+    }
+
+}
