@@ -1,0 +1,123 @@
+h1 {
+    font-family: "Anton", sans-serif;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-family: "Anton", sans-serif;
+}
+
+body {
+    font-family: "Work Sans", sans-serif;
+    color: #333;
+    line-height: 1.5em;
+    margin: 0;
+    background-color: rgb(228, 57, 125);
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+header {
+    text-align: center;
+    height: 125px;
+    display: grid;
+    place-content: center;
+}
+
+main {
+    display: flex;
+    box-sizing: border-box;
+
+
+    border: 10px solid black;
+    padding: 20px;
+    margin: 0 auto;
+    border-radius: 10px;
+    background-color: rgb(255, 164, 190);
+    width: fit-content;
+    max-width: 70%;
+    margin-bottom: 20px;
+    margin-top: 20px;
+
+}
+
+button {
+    font-family: "Anton", sans-serif;
+    font-size: 25px;
+    
+}
+
+section {
+    flex: 1;
+    padding: 40px;
+}
+
+#madlib-questions {
+    display: block;
+}
+
+
+
+#madlib-overlay {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+}
+
+#madlib-overlay article {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+    width: 60%;
+    height: 70vh;
+    padding: 40px;
+}
+
+form input, form label {
+    display: block;
+}
+
+form input {
+    margin-bottom: 1em;
+}
+
+
+span {
+    font-weight: bold;
+    color: rgb(0, 251, 255);
+}
+
+#error {
+    color: rgb(0, 251, 255);
+}
+
+#madlib img {
+    width: 200px;
+    height: auto;
+}
+
+#close {
+    font-family: "Anton", sans-serif;
+    font-size: 16px;
+    display: inline-block;
+    background-color: rgb(228, 57, 125);
+    color: rgb(0, 0, 0);
+    padding: 10px;
+    border-radius: 6px;
+    text-decoration: none;
+
+}
+
+#close:hover {
+    background-color: rgb(0, 251, 255);
+}
