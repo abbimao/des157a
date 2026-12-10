@@ -61,9 +61,6 @@ section {
     display: block;
 }
 
-/* Change display: none; to
-display: block; so that you can 
-design the look of the overlay. */
 
 
 #madlib-overlay {
@@ -95,9 +92,6 @@ form input {
     margin-bottom: 1em;
 }
 
-/* I added the two rules below, but you can do
-a lot more to style your MadLib and make it more
-visually interesting. */
 span {
     font-weight: bold;
     color: red;

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MadLib: Angry Bunnies</title>
+    
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+    <script src="script.js" defer></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>ANGRY BUNNIES!</h1>
+        <p>What's wrong with the bunnies?</p>
+    </header>
+    <main>
+        <section>
+            <h2>Sadie and Susie are arguing!</h2>
+            <img src="images/1000060034.png" alt="sadie and susie">
+        </section>
+        <section id="madlib-questions">
+            <h2>What Happened?</h2>
+            <form>
+                <label for="day">Name A Day:</label>
+                <input type="text" id="day">
+
+                <label for="adjective1">Adjective:</label>
+                <input type="text" id="adjective1">
+
+                <label for="adjective2">Adjective:</label>
+                <input type="text"  id="adjective2">
+
+                <label for="musical-artist">Name a Musical Artist:</label>
+                <input type="text" id="musical-artist">
+
+                <label for="noun1">Noun:</label>
+                <input type="text" id="noun1">
+
+                <label for="verb-ing">Verb With -ing:</label>
+                <input type="text" id="verb-ing">
+
+                <label for="adjective3">Adjective:</label>
+                <input type="text" id="adjective3">
+
+                <label for="noun2">Noun:</label>
+                <input type="text" id="noun2">
+
+                <label for="action-phrase">An Action Phrase:</label>
+                <input type="text" id="action-phrase">
+                
+                <button type="submit">Generate MadLib</button>
+            </form>
+            <div id="error"></div>
+        </section>
+        
+        <section id="madlib-overlay">
+            <article>
+
+            
+                <div id="madlib">
+            
+
+                </div>
+
+                <p><a href="#" id="close">Close</a></p>
+            </article>
+
+        </section>
+    </main>
+    
+</body>
+</html>
