@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hungry Bunnies</title>
+	<link href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" rel="stylesheet">
+	<link href="styles.css" rel="stylesheet">
+	<script src="script.js" defer></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Titan+One&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>HUNGRY BUNNIES</h1>
+    <h2>WHO WILL WIN?</h2>
+    
+    <h3>HOW TO PLAY</h3>
+    
+    <p>There are two bunnies. The bunny's whose turn it is rolls the dice. The total of the roll is added to the current bunny's score, unless either die comes up as a "one". If this happens, this player's turn is over, and it is the other player’s turn. After each roll, the current bunny can either roll again, (assuming a "one" was not rolled) or if the current bunny feels that luck is running thin, they can pass to the other bunny. The first bunny to get 30 points or higher wins. Also! If you roll two "ones" (snake eyes), your current score gets zeroed out. So let's avoid that!</p>
+
+    <div id="gamecontrol">
+        <h2>Start a Game</h2>
+        <button id="startgame">Randomly Pick the First Bunny, and Start the Game</button>
+    </div>
+
+
+    <div id="layout">
+        <div id="bunny1">
+            <img src="images/bunny1.png" alt="bun1">
+            <h2>BUNNY 01</h2>
+        </div>
+        <div id="dice">
+            <div id="game"></div>
+            <div id="actions"></div>
+        </div>
+        <div id="bunny2">
+            <img src="images/bunny2.png" alt="bun2">
+            <h2>BUNNY 02</h2>
+        </div>
+    </div>
+
+    <div id="score"></div>
+
+    <footer>
+    <a href="sources.html">Sources</a>
+    </footer>
+    
+</body>
+</html>

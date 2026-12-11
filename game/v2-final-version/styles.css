@@ -1,0 +1,127 @@
+h1 {
+    font-family: "Titan One", sans-serif;
+    font-size: 45px;
+    text-align: center;
+    color: rgb(255, 226, 188);
+    margin: 0;
+}
+
+h2 {
+    font-family: "Titan One", sans-serif;
+    font-size: 20px;
+    text-align: center;
+    color: rgb(255, 226, 188);
+    margin-top: 5px;
+}
+
+h3 {
+    font-family: "Titan One", sans-serif;
+    font-size: 20px;
+    text-align: center;
+    color: rgb(255, 226, 188);
+    margin: 0;
+}
+
+p {
+    font-family: "Work Sans", sans-serif;
+    text-align: center;
+    font-size: 12px;
+    color: rgb(255, 226, 188);
+    padding: 20px 20px;
+    margin: 0 auto;
+    border-radius: 10px;
+    background-color: rgb(254, 9, 115);
+    width: 600px;
+
+}
+
+body {
+    background-color: rgb(255, 101, 150);
+    color:rgb(255, 226, 188);
+    text-align: center;
+    font-family: "Work Sans", sans-serif;
+}
+
+button {
+    background-color: #E82070;
+    color: #FFE2BC;
+    border: none;
+    border-radius: 30px;
+    padding: 6px 15px;
+    font-family: "Titan One", sans-serif;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #14c9ae;
+}
+
+#gamecontrol {
+    background-color: rgb(255, 101, 150);
+    border-radius: 35px;
+    max-width: 900px;
+    margin: auto;
+}
+
+#gamecontrol h2 {
+    font-size: 35px;
+    font-family: "Titan One", sans-serif;
+    color: rgb(255, 226, 188);
+    margin-bottom: 5px;
+}
+
+#game {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 200px;
+    gap: 10px;
+}
+
+#game p {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+#game img {
+    width: 75px;
+    height: auto;
+    margin: 5px;
+}
+
+#actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#score {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+#dice {
+    width: 250px;
+    text-align: center;
+}
+
+#layout {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#bunny1, #bunny2 {
+    width: 250px;
+}
+
+#bunny1 img, #bunny2 img {
+    width: 180px;
+    height: auto;
+}
