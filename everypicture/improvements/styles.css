@@ -1,0 +1,159 @@
+:root {
+    --sliderwidth: ;
+}
+
+@keyframes moveSlider {
+    from { left: 0; }
+    to { left: var(--sliderwidth) }
+}
+.animate {
+    animation-name: moveSlider;
+    animation-duration: 60s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Source Code Pro', sans-serif;
+    color: #333;
+    background: url(images/1000060053.jpg);
+    margin: 0;
+    padding-top: 150px;
+}
+
+h2, p {
+    margin: 0 0 1em 0;
+}
+
+header h1 {
+    text-align: center;
+    font-family: 'Titan One', sans-serif;
+    font-size: 50px;
+    color: #ffefef;
+    margin-bottom: 10px;
+}
+
+header p {
+    text-align: center;
+    font-family: 'Source Code Pro', sans-serif;
+    font-size: 16px;
+    color:#ffefef;
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: center;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.photo {
+    border: 5px solid #ffefef;
+    border-radius: 10px;
+    transition: transform 0.4s ease;
+}
+
+.photo:hover {
+    transform: scale(1.1);
+}
+
+
+p {
+    line-height: 1.5em;
+}
+
+article img { 
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+#one {
+    width: 100%;
+    overflow-x: hidden;
+    height: 200px;
+    position: relative;
+
+}
+
+
+.slider {
+    display: flex;
+    position: absolute;
+    top:50%;
+    left: 50%; 
+    height: 200px;
+    transform: translate(-50%, -50%);
+}
+
+.sliderpaused {
+    display: flex;
+    position: absolute;
+    top:0;
+    height: 200px;
+}
+
+.slider div img {
+    display: block;
+    margin-right: 20px;
+    height: 180px;
+    width: auto;
+    object-fit: contain;
+}
+
+.a, .b {
+   display: flex;
+   height: 100%;
+}
+
+
+.hidden {
+    visibility: hidden;
+    opacity: 0;
+}
+
+
+
+.overlay {
+    position: absolute;
+    background-color: rgba(0,0,0,0.5);
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    transition-property: visibility, opacity;
+    transition-duration: 1s;
+    transition-timing-function: ease;
+    display: grid;
+    place-content:center;
+}
+
+.overlay article {
+    box-sizing: border-box;
+    background-color:#ffefef;
+    padding: 20px;
+    width: 60vw;
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    position: relative;
+    box-shadow: 0px 0px 20px 0px #000000;   
+}
+
+.overlay article img, .overlay article div {
+    width: 50%;
+}
+
+.corner {
+    font-size: 36px;
+    margin: 0;
+    padding: 0;
+    border:none;
+    background-color: transparent;
+    color:rgb(0, 0, 0);
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    cursor: pointer;
+    outline: none;
+}
